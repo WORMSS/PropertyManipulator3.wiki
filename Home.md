@@ -1,3 +1,6 @@
+####v0.0.6
+* Added: Button to console.log the object being manipulated.
+
 ####v0.0.5
 * Added: Alpha to colour hex
 
