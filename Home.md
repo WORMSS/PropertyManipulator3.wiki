@@ -1,3 +1,12 @@
+####v0.1.1
+* Fixed: Storing property id after the changes from v0.1.0 incorrectly for set_data call.
+
+####v0.1.0
+* Added: Collapsible Menu. Total re-write of the menu.
+* Updated: Split css up into more manageable chunks.
+* Updated: html/css to make menu/content less hacky.
+* Updated: better self generated nodenames, very very low chance of duplication now.
+
 ####v0.0.6
 * Added: Button to console.log the object being manipulated.
 
