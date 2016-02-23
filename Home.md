@@ -1,3 +1,11 @@
+####v0.2.0
+* Fixed: Spoon/no Spoon test to stop showing both at once. from v0.1.0
+* Added: Updating on page update. (Not perfect yet)
+* Updated: Visual colours for types in menu.
+* Updated: Menu expanded by default
+* Updated: Changed test for valid pages.
+* Removed: background page + needed permissions (YAY)
+
 ####v0.1.1
 * Fixed: Storing property id after the changes from v0.1.0 incorrectly for set_data call.
 
