@@ -1,22 +1,22 @@
 ####v0.3.0
-Added: ScrollTo selected item.
-Added: Collapse/Expand on doubleClick
-Added: AssignVariable function
-Updated: Colours to make them less vibrant
-Updated: Expand/Collapse text to help identify
+* Added: ScrollTo selected item.
+* Added: Collapse/Expand on doubleClick
+* Added: AssignVariable function
+* Updated: Colours to make them less vibrant
+* Updated: Expand/Collapse text to help identify
 
 ####v0.2.1
-Fixed: removed debugging console.
+* Fixed: removed debugging console.
 
 ####v0.2.1
-Fixed: test for not possible MovieClip properties. (No idea what Pawel is doing)
-Fixed: Title for Collapse/Expand all button.
-Fixed: Menu flashing multiple times during update. (Introduced small delay).
-Added: Refresh Button on No-Spoon page.
-Added: Tease for Search/Filter options.
-Added: Max limit for numbers so cannot go higher than certain values.
-Updated: Collapse Menu will always show selected item on collapse all.
-Updated: warning icon from red to yellow for noliveupdate.
+* Fixed: test for not possible MovieClip properties. (No idea what Pawel is doing)
+* Fixed: Title for Collapse/Expand all button.
+* Fixed: Menu flashing multiple times during update. (Introduced small delay).
+* Added: Refresh Button on No-Spoon page.
+* Added: Tease for Search/Filter options.
+* Added: Max limit for numbers so cannot go higher than certain values.
+* Updated: Collapse Menu will always show selected item on collapse all.
+* Updated: warning icon from red to yellow for noliveupdate.
 
 ####v0.2.0
 * Fixed: Spoon/no Spoon test to stop showing both at once. from v0.1.0
