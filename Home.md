@@ -1,3 +1,14 @@
+####v0.5.0
+* Added: textOffsetX / textOffsetY properties.
+* Updated: new way of doing highlighting, not using collider on the object anymore.
+* Updated: invisible items now highlight grey.
+
+####v0.4.1
+* Updated: no highlight on invisible items.
+
+####v0.4.0
+* Added: Highlight displayObjects
+
 ####v0.3.0
 * Added: ScrollTo selected item.
 * Added: Collapse/Expand on doubleClick
