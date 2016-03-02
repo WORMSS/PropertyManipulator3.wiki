@@ -1,3 +1,8 @@
+####v0.7.0
+* Fixed: Allow to type minus in number (if allowed negative)
+* Fixed: typing number updates correctly (including delete)
+* Added: SystemText vertical/horizontalAlignment via selection input + scrollWheel
+
 ####v0.6.0
 * Added: menu will try it's best to remember collapsed nodes. (Will work better with Engine Update)
 * Updated: Particles are hidden by default
