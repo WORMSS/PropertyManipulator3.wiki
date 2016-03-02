@@ -1,3 +1,7 @@
+####v0.6.0
+* Added: menu will try it's best to remember collapsed nodes. (Will work better with Engine Update)
+* Updated: Particles are hidden by default
+
 ####v0.5.0
 * Added: textOffsetX / textOffsetY properties.
 * Updated: new way of doing highlighting, not using collider on the object anymore.
