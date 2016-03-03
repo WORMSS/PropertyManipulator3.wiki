@@ -1,10 +1,10 @@
 ####v0.9.0
-Fixed: Particles not being filtered out. (Bad Spelling)
-Added: Highlight origin point when changing x/y properties.
-Added: Highlight anchor point when changing anchorX, anchorY, rotation, scaleX, scaleY
+* Fixed: Particles not being filtered out. (Bad Spelling)
+* Added: Highlight origin point when changing x/y properties.
+* Added: Highlight anchor point when changing anchorX, anchorY, rotation, scaleX, scaleY
 
 ####v0.8.0
-Added: Filtering and show particles
+* Added: Filtering and show particles
 
 ####v0.7.0
 * Fixed: Allow to type minus in number (if allowed negative)
