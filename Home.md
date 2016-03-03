@@ -1,3 +1,6 @@
+####v0.8.0
+Added: Filtering and show particles
+
 ####v0.7.0
 * Fixed: Allow to type minus in number (if allowed negative)
 * Fixed: typing number updates correctly (including delete)
