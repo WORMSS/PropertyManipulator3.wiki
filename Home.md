@@ -1,3 +1,8 @@
+####v0.9.0
+Fixed: Particles not being filtered out. (Bad Spelling)
+Added: Highlight origin point when changing x/y properties.
+Added: Highlight anchor point when changing anchorX, anchorY, rotation, scaleX, scaleY
+
 ####v0.8.0
 Added: Filtering and show particles
 
