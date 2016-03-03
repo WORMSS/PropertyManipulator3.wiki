@@ -33,7 +33,7 @@
 * Updated: Colours to make them less vibrant
 * Updated: Expand/Collapse text to help identify
 
-####v0.2.1
+####v0.2.2
 * Fixed: removed debugging console.
 
 ####v0.2.1
