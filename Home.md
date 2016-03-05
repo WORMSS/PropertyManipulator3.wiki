@@ -1,3 +1,7 @@
+####v0.10.0
+* Fixed: Text editing for SystemText
+* Added: Start/Stop functions for ParticleEmitter
+
 ####v0.9.0
 * Fixed: Particles not being filtered out. (Bad Spelling)
 * Added: Highlight origin point when changing x/y properties.
