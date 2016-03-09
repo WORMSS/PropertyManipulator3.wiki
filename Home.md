@@ -1,4 +1,8 @@
 ####v0.10.0
+* Added: Text AutoFit for SystemText
+* Updated: Added spaces for properties and boxes for sections.
+
+####v0.10.0
 * Fixed: Text editing for SystemText
 * Added: Start/Stop functions for ParticleEmitter
 
