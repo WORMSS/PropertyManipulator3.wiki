@@ -1,4 +1,4 @@
-####v0.10.0
+####v0.11.0
 * Added: Text AutoFit for SystemText
 * Updated: Added spaces for properties and boxes for sections.
 
