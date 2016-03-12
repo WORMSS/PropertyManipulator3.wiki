@@ -1,3 +1,10 @@
+####v0.13.0
+* Added: colliderStrokeWidth, fontStrokeColour, fontStrokeWidth, drawFill, drawStroke
+
+####v0.12.0
+* Added: Blacklist timing.xml from requests for update
+* Added: cgeColour picker v1
+
 ####v0.11.0
 * Added: Text AutoFit for SystemText
 * Updated: Added spaces for properties and boxes for sections.
