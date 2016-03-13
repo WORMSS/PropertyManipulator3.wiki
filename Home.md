@@ -1,3 +1,6 @@
+####v0.16.0
+* Added: Animation ids to info panel
+
 ####v0.15.0
 * Added: Dark Theme.
 
