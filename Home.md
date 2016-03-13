@@ -1,3 +1,6 @@
+####v0.15.0
+* Added: Dark Theme.
+
 ####v0.14.0
 * Added: TextSearch/Filter "WOOHOO"
 * Added: Function to force objects visible going up the parent tree.
