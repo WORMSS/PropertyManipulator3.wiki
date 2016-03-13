@@ -1,3 +1,7 @@
+####v0.14.0
+* Added: TextSearch/Filter "WOOHOO"
+* Added: Function to force objects visible going up the parent tree.
+
 ####v0.13.0
 * Added: colliderStrokeWidth, fontStrokeColour, fontStrokeWidth, drawFill, drawStroke
 
