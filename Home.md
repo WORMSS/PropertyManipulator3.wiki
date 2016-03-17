@@ -1,3 +1,6 @@
+####v0.17.0
+* Added: Option to set stage as root rather than screen.
+
 ####v0.16.0
 * Added: Animation ids to info panel
 
