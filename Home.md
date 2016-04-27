@@ -1,3 +1,14 @@
+####v0.19.0
+* Fixed: Rounding to 2dp.
+* Added: Collider Support.
+
+####v0.18.0
+* Added: Dark Theme
+* Fixed: Alignment comments no longer copy/paste.
+
+####v0.17.1
+* Fixed: Multiple focusing on refresh.
+
 ####v0.17.0
 * Added: Option to set stage as root rather than screen.
 
