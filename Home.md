@@ -1,3 +1,14 @@
+####v0.21.0
+* Added: filter by type (class)
+
+####v0.20.1
+* Updated: put standard DisplayObject properties for ParticleEmitter
+
+####v0.20.0
+* Added: 'selectable' property (collider touchable)
+* Added: resize menu (as click rather than drag)
+* Updated: better update function. (failed attempt)
+
 ####v0.19.0
 * Fixed: Rounding to 2dp.
 * Added: Collider Support.
